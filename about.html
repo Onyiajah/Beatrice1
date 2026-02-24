@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Uluntu Africa (F.A.C.E), a community-led organization committed to creating a more equitable and sustainable world through climate justice, gender justice, economic equity, and political advocacy.">
+    <meta name="keywords" content="Uluntu Africa, about us, F.A.C.E, social justice, community empowerment, climate justice, gender justice, economic equity, advocacy organization, Africa">
+    <meta property="og:title" content="About Us | Uluntu Africa">
+    <meta property="og:description" content="Uluntu Africa (F.A.C.E) is committed to creating a more equitable and sustainable world for all, championing justice, equity, and dignity.">
+    <meta property="og:image" content="./images/uluntu-logo.png">
+    <meta property="og:type" content="website">
+    <title>About Us | Uluntu Africa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --gold-light: #f4e467;
+            --purple: #9b6fd8;
+            --black: #000;
+            --dark: #0a0a0a;
+            --dark-warm: #1a1510;
+            --white: #fff;
+            --text-muted: rgba(255, 255, 255, 0.75);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--black);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            color: var(--white);
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: linear-gradient(90deg, #fff 0%, #fff 15%, #1a1510 40%, #000 100%);
+            border-bottom: 2px solid rgba(212, 175, 55, 0.5);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-image {
+            height: 55px;
+            width: auto;
+        }
+
+        .nav {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover,
+        .nav a.active {
+            color: #d4af37;
+        }
+
+        .donate-btn {
+            background: var(--gold);
+            color: #000;
+            padding: 11px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .donate-btn:hover {
+            background: var(--gold-light);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+        }
+
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #000 0%, #1a1510 50%, #000 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 1200px;
+            padding: 80px 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-eyebrow {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.1;
+            margin-bottom: 28px;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Story Section */
+        .story-section {
+            padding: 120px 50px;
+            background: linear-gradient(180deg, #000 0%, #1a1510 100%);
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--purple) 70%, transparent 100%) 1;
+        }
+
+        .story-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .story-content {
+            padding: 50px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+        }
+
+        .story-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .story-label::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+        }
+
+        .story-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .story-text {
+            font-size: 17px;
+            line-height: 1.85;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .story-text:last-child {
+            margin-bottom: 0;
+        }
+
+        .story-images {
+            position: relative;
+        }
+
+        .story-stat-card {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--gold-light)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+            padding: 24px 32px;
+            z-index: 5;
+        }
+
+        .story-stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .story-stat-label {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.3;
+        }
+
+        .story-main-image {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+        }
+
+        .story-main-image img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .story-main-image:hover img {
+            transform: scale(1.02);
+        }
+
+        /* Mission Vision Section */
+        .mission-vision-section {
+            padding: 120px 50px;
+            background: linear-gradient(135deg, #000 0%, #1a1510 50%, #000 100%);
+        }
+
+        .mission-vision-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .mv-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .mv-header-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 16px;
+        }
+
+        .mv-header-subtitle {
+            font-size: 18px;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .vision-block,
+        .mission-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+
+        .mission-block {
+            margin-bottom: 0;
+        }
+
+        .mv-content {
+            padding: 50px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+        }
+
+        .mv-label {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .mv-text {
+            font-size: 17px;
+            line-height: 1.85;
+            color: var(--text-muted);
+        }
+
+        .mv-divider {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+            margin-top: 32px;
+        }
+
+        .mv-image-wrapper {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+        }
+
+        .mv-image-wrapper img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .mv-image-wrapper:hover img {
+            transform: scale(1.02);
+        }
+
+        /* Core Values Section */
+        .values-section {
+            padding: 120px 50px;
+            background: linear-gradient(180deg, #1a1510 0%, #000 100%);
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--purple) 70%, transparent 100%) 1;
+        }
+
+        .values-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .values-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .values-eyebrow {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .values-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.3;
+            margin-bottom: 16px;
+        }
+
+        .values-subtitle {
+            font-size: 18px;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .values-grid-bottom {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .value-card {
+            padding: 48px 36px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+            transition: transform 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .value-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gold);
+            color: #000;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 28px;
+        }
+
+        .value-icon svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .value-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+
+        .value-card-text {
+            font-size: 15px;
+            line-height: 1.75;
+            color: var(--text-muted);
+        }
+
+        /* Diversity Section */
+        .diversity-section {
+            padding: 120px 50px;
+            background: linear-gradient(180deg, #000 0%, #1a1510 100%);
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--purple) 70%, transparent 100%) 1;
+        }
+
+        .diversity-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .diversity-image-wrapper {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+        }
+
+        .diversity-image-wrapper img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .diversity-image-wrapper:hover img {
+            transform: scale(1.02);
+        }
+
+        .diversity-content {
+            padding: 50px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+        }
+
+        .diversity-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .diversity-label::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+        }
+
+        .diversity-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .diversity-text {
+            font-size: 17px;
+            line-height: 1.85;
+            color: var(--text-muted);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 120px 50px;
+            background: linear-gradient(135deg, #1a1510 0%, #000 100%);
+        }
+
+        .cta-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 80px 60px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+            position: relative;
+        }
+
+        .cta-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .cta-text {
+            font-size: 20px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto 48px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: var(--gold);
+            color: #000;
+            padding: 18px 48px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 8px 30px rgba(212, 175, 55, 0.35);
+        }
+
+        .cta-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 40px rgba(212, 175, 55, 0.5);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            box-shadow: none;
+        }
+
+        .cta-button.secondary:hover {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold-light);
+            color: var(--gold-light);
+        }
+
+        /* Footer */
+        .main-footer {
+            background: linear-gradient(135deg, #000 0%, #1a1510 50%, #000 100%);
+            padding: 80px 50px 30px;
+        }
+
+        .main-footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand {
+            max-width: 400px;
+        }
+
+        .footer-logo {
+            display: inline-block;
+            background: #fff;
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .footer-logo-image {
+            height: 50px;
+            width: auto;
+            display: block;
+        }
+
+        .footer-tagline {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .footer-column {
+            color: #fff;
+        }
+
+        .footer-column-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 25px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-link-item {
+            margin-bottom: 15px;
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-link:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #9b6fd8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transform: translateX(5px);
+        }
+
+        .footer-bottom-bar {
+            padding-top: 30px;
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(90deg, transparent 0%, #d4af37 30%, #9b6fd8 70%, transparent 100%) 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-copyright {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 14px;
+        }
+
+        .footer-legal-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-legal-link {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-legal-link:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #9b6fd8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .header {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 48px;
+            }
+
+            .story-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .vision-block,
+            .mission-block {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .values-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+
+            .values-grid-bottom {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+
+            .diversity-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+
+            .mv-label {
+                font-size: 48px;
+            }
+
+            .mv-header-title {
+                font-size: 36px;
+            }
+
+            .values-title {
+                font-size: 36px;
+            }
+
+            .cta-title {
+                font-size: 36px;
+            }
+
+            .cta-container {
+                padding: 50px 30px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 36px;
+            }
+
+            .story-content {
+                padding: 30px;
+            }
+
+            .story-title {
+                font-size: 28px;
+            }
+
+            .story-main-image img {
+                height: 350px;
+            }
+
+            .mv-content {
+                padding: 30px;
+            }
+
+            .mv-label {
+                font-size: 36px;
+            }
+
+            .mv-image-wrapper img {
+                height: 350px;
+            }
+
+            .values-grid,
+            .values-grid-bottom {
+                grid-template-columns: 1fr;
+            }
+
+            .diversity-content {
+                padding: 30px;
+            }
+
+            .diversity-title {
+                font-size: 28px;
+            }
+
+            .diversity-image-wrapper img {
+                height: 350px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom-bar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-legal-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/uluntu-logo.png" alt="Uluntu Africa" class="logo-image">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="our-work.html">Our Work</a>
+            <a href="#sankofa">Sankofa</a>
+            <a href="about.html" class="active">About</a>
+            <a href="#donate" class="donate-btn">DONATE</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-eyebrow">Who We Are &bull; Our Story &bull; Our Impact</p>
+            <h1 class="hero-title">About Uluntu Africa</h1>
+            <p class="hero-subtitle">
+                Uluntu Africa (F.A.C.E) was established with a commitment to creating a more equitable
+                and sustainable world for all &mdash; especially in recognizing and addressing the unique
+                challenges faced by women and persons who embody multiple identities.
+            </p>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story-section">
+        <div class="story-container">
+            <div class="story-content">
+                <div class="story-label">Our Story</div>
+                <h2 class="story-title">Rooted in Justice, Driven by Community</h2>
+                <p class="story-text">
+                    Uluntu Africa exists to tackle injustice, inequality, and climate challenges from the ground up. We believe real change starts with the people most impacted.
+                </p>
+                <p class="story-text">
+                    By working together, we amplify marginalized voices, push for fair policies, and strengthen communities to meet today&rsquo;s and tomorrow&rsquo;s challenges. 
+                </p>
+                <p class="story-text">
+                    We aim to dismantle systems of oppression, champion policies that support environmental and social justice, and empower communities through advocacy and education. We envision a society where marginalized voices are at the forefront of sustainable solutions, and where developmental and political systems are built on the principles of feminism, environmental stewardship, and inclusivity.
+                </p>
+            </div>
+            <div class="story-images">
+                <div class="story-main-image">
+                    <img src="./images/Image_fx (66).png" alt="Community members gathering for empowerment workshop" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision-section">
+        <div class="mission-vision-container">
+            <div class="mv-header">
+                <h2 class="mv-header-title">Equality, Freedom, and Dignity for All</h2>
+                <p class="mv-header-subtitle">Our vision and mission guide every initiative, partnership, and community action we undertake.</p>
+            </div>
+
+            <!-- Vision Block -->
+            <div class="vision-block">
+                <div class="mv-content">
+                    <h2 class="mv-label">Vision</h2>
+                    <p class="mv-text">
+                        To create a future where justice is the foundation of all actions. We strive for a society where People have equal access to opportunities, resources, and decision-making power. We envision a world where the impacts of climate change are addressed equitably, where marginalized people are the architects of sustainability, and where political systems prioritize the dual imperatives of people's well-being and planetary health.
+                    </p>
+                    <div class="mv-divider"></div>
+                </div>
+                <div class="mv-image-wrapper">
+                    <img src="./images/ChatGPT Image Jan 31, 2026, 04_49_05 PM.png" alt="Community members working together on empowerment initiatives" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Mission Block -->
+            <div class="mission-block">
+                <div class="mv-image-wrapper">
+                    <img src="./images/ChatGPT Image Jan 29, 2026, 11_00_59 PM.png" alt="Women in leadership positions championing community change" loading="lazy">
+                </div>
+                <div class="mv-content">
+                    <h2 class="mv-label">Mission</h2>
+                    <p class="mv-text">
+                        Our mission is to create a just and sustainable society where all persons, regardless of gender, socio-economic status, sexual orientation, and or other diversities, have equal access to resources, opportunities, and decision-making power. We aim to dismantle systems of oppression, center marginalized voices, and promote structures and policies that prioritize environmental sustainability and social justice.
+                    </p>
+                    <div class="mv-divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="values-section">
+        <div class="values-container">
+            <div class="values-header">
+                <p class="values-eyebrow">What Guides Us</p>
+                <h2 class="values-title">Our Core Values</h2>
+                <p class="values-subtitle">The principles that shape every decision, partnership, and initiative we pursue.</p>
+            </div>
+
+            <div class="values-grid">
+                <!-- Value 1: Equality -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="3" y1="12" x2="21" y2="12"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <line x1="3" y1="18" x2="21" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3 class="value-card-title">Equality</h3>
+                    <p class="value-card-text">
+                        We believe in a world where all persons have equal access to resources, opportunities, and decision-making power regardless of gender, socio-economic status, or identity.
+                    </p>
+                </div>
+
+                <!-- Value 2: Environmental Sustainability & Political Justice -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="value-card-title">Environmental Sustainability &amp; Political Justice</h3>
+                    <p class="value-card-text">
+                        We champion policies that prioritize environmental stewardship and political systems that serve the dual imperatives of people's well-being and planetary health.
+                    </p>
+                </div>
+
+                <!-- Value 3: Inclusion -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="value-card-title">Inclusion</h3>
+                    <p class="value-card-text">
+                        We create spaces where everyone feels seen, heard, and valued &mdash; centering the voices and needs of women, gender-diverse individuals, and those embodying multiple identities.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="values-grid-bottom">
+                <!-- Value 5: Education & Awareness -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="value-card-title">Education &amp; Awareness</h3>
+                    <p class="value-card-text">
+                        We raise awareness about the intersection of climate change and social justice, promoting education and engagement within communities and challenging misconceptions and systemic inequalities.
+                    </p>
+                </div>
+
+                <!-- Value 6: Accountability -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="value-card-title">Accountability</h3>
+                    <p class="value-card-text">
+                        We hold ourselves and institutions accountable &mdash; using legal and advocacy mechanisms to ensure governments and systems deliver on their commitments to justice and sustainability.
+                    </p>
+                </div>
+
+                <!-- Value 7: Resilience -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h3 class="value-card-title">Resilience</h3>
+                    <p class="value-card-text">
+                        We foster resilience in communities facing the disproportionate impacts of climate change, supporting them to adapt, thrive, and lead the way toward sustainable solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diversity Section -->
+    <section class="diversity-section">
+        <div class="diversity-container">
+            <div class="diversity-image-wrapper">
+                <img src="./images/mission-community-empowerment.jpg" alt="Diverse group of community members collaborating together" loading="lazy">
+            </div>
+            <div class="diversity-content">
+                <div class="diversity-label">Our Commitment</div>
+                <h2 class="diversity-title">Diversity, Equity, and Inclusion at Our Core</h2>
+                <p class="diversity-text">
+                    We believe in amplifying diverse voices and creating spaces where everyone feels seen, heard, and valued.
+                    Our work is driven by the communities we serve, ensuring that every initiative reflects their needs and aspirations.
+                </p>
+                <p class="diversity-text" style="margin-top: 20px;">
+                    From programme design to leadership structures, we are committed to reflecting the rich diversity
+                    of the communities we partner with. Inclusion is not an afterthought &mdash; it is the foundation
+                    upon which all of our work is built.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2 class="cta-title">Join Us in Building a Just Future</h2>
+            <p class="cta-text">
+                Whether you're a partner organisation, volunteer, donor, or community member,
+                there's a place for you in the Uluntu movement. Together, we can build a world
+                where justice, equity, and dignity are a reality for all.
+            </p>
+            <div class="cta-buttons">
+                <a href="#donate" class="cta-button">Support Our Work</a>
+                <a href="our-work.html" class="cta-button secondary">Explore Our Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="main-footer-container">
+            <div class="footer-content">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/uluntu-logo.png" alt="Uluntu Africa" class="footer-logo-image">
+                    </div>
+                    <p class="footer-tagline">Building a more equitable and sustainable world for all</p>
+                </div>
+
+                <!-- Navigate Column -->
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Navigate</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="index.html" class="footer-link">Home</a></li>
+                        <li class="footer-link-item"><a href="our-work.html" class="footer-link">Our Work</a></li>
+                        <li class="footer-link-item"><a href="#sankofa" class="footer-link">Sankofa</a></li>
+                        <li class="footer-link-item"><a href="about.html" class="footer-link">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Column -->
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="#blog" class="footer-link">Blog</a></li>
+                        <li class="footer-link-item"><a href="#publications" class="footer-link">Publications</a></li>
+                        <li class="footer-link-item"><a href="#reports" class="footer-link">Reports</a></li>
+                        <li class="footer-link-item"><a href="#media" class="footer-link">Media</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get Involved Column -->
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Get Involved</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="#volunteer" class="footer-link">Volunteer</a></li>
+                        <li class="footer-link-item"><a href="#donate" class="footer-link">Donate</a></li>
+                        <li class="footer-link-item"><a href="#partner" class="footer-link">Partner</a></li>
+                        <li class="footer-link-item"><a href="#events" class="footer-link">Events</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom-bar">
+                <p class="footer-copyright">&copy; 2025 Uluntu Africa (F.A.C.E). All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#privacy" class="footer-legal-link">Privacy Policy</a>
+                    <a href="#terms" class="footer-legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

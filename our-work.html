@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Uluntu Africa's work in Climate Justice, Economic Equity, Gender Justice, Policy Advocacy, and Political Justice across the continent.">
+    <title>Our Work | Uluntu Africa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #d4af37;
+            --gold-light: #f4e467;
+            --purple: #9b6fd8;
+            --black: #000;
+            --dark: #0a0a0a;
+            --dark-warm: #1a1510;
+            --white: #fff;
+            --text-muted: rgba(255, 255, 255, 0.75);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--black);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            color: var(--white);
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: linear-gradient(90deg, #fff 0%, #fff 15%, #1a1510 40%, #000 100%);
+            border-bottom: 2px solid rgba(212, 175, 55, 0.5);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-image {
+            height: 55px;
+            width: auto;
+        }
+
+        .nav {
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover,
+        .nav a.active {
+            color: #d4af37;
+        }
+
+        .donate-btn {
+            background: var(--gold);
+            color: #000;
+            padding: 11px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .donate-btn:hover {
+            background: var(--gold-light);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #000 0%, #1a1510 50%, #000 100%);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 1200px;
+            padding: 80px 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-eyebrow {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.1;
+            margin-bottom: 28px;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+
+        /* Introduction Section */
+        .intro-section {
+            padding: 100px 50px;
+            background: linear-gradient(180deg, #000 0%, #1a1510 100%);
+        }
+
+        .intro-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .intro-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .intro-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.3;
+            margin-bottom: 32px;
+        }
+
+        .intro-text {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-muted);
+        }
+
+        /* Merged Climate & Economic Section */
+        .merged-section {
+            padding: 120px 50px;
+            background: linear-gradient(135deg, #000 0%, #1a1510 50%, #000 100%);
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(90deg, transparent 0%, var(--gold) 30%, var(--purple) 70%, transparent 100%) 1;
+        }
+
+        .merged-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .merged-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 120px;
+            align-items: start;
+        }
+
+        /* Climate Justice - Content Left, Images Right */
+        .climate-pillar {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .climate-content {
+            order: 1;
+        }
+
+        .climate-images {
+            order: 2;
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+        }
+
+        .climate-image-main {
+            grid-column: 1 / 10;
+            aspect-ratio: 4 / 3;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .climate-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 0.7s ease, transform 0.7s ease;
+        }
+
+        .climate-image-main:hover img {
+            transform: scale(1.02);
+        }
+
+        .climate-image-small {
+            grid-column: 7 / 13;
+            grid-row: 1;
+            aspect-ratio: 3 / 4;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border: 8px solid #1a1510;
+            position: relative;
+            margin-top: auto;
+            margin-bottom: -24px;
+            z-index: 2;
+        }
+
+        .climate-image-small img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Economic Equity - Images Left, Content Right */
+        .economic-pillar {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .economic-content {
+            order: 2;
+        }
+
+        .economic-images {
+            order: 1;
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+        }
+
+        .economic-image-main {
+            grid-column: 4 / 13;
+            aspect-ratio: 4 / 3;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .economic-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 0.7s ease, transform 0.7s ease;
+        }
+
+        .economic-image-main:hover img {
+            transform: scale(1.02);
+        }
+
+        .economic-image-small {
+            grid-column: 1 / 7;
+            grid-row: 1;
+            aspect-ratio: 3 / 4;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border: 8px solid #1a1510;
+            position: relative;
+            margin-top: auto;
+            margin-bottom: -24px;
+            z-index: 2;
+        }
+
+        .economic-image-small img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Pillar Content Styles */
+        .pillar-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .pillar-badge::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+        }
+
+        .pillar-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .pillar-description {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .pillar-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--gold);
+            color: #000;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 11px 28px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            margin-top: 16px;
+        }
+
+        .pillar-link:hover {
+            gap: 20px;
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+        }
+
+        .pillar-link::after {
+            content: '→';
+            font-size: 20px;
+        }
+
+        /* Banner Breaker */
+        .banner-breaker {
+            position: relative;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(26,21,16,0.8)),
+                        url('./images/ChatGPT Image Jan 31, 2026, 04_49_05 PM.png');
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+
+        .banner-content {
+            text-align: center;
+            max-width: 900px;
+            padding: 80px 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .banner-badge {
+            display: inline-block;
+            padding: 8px 24px;
+            background: var(--gold);
+            color: #000;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+        }
+
+        .banner-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .banner-subtitle {
+            font-size: 20px;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+
+        /* Gender Justice Custom Section */
+        .gender-section {
+            background: linear-gradient(180deg, #1a1510 0%, #000 100%) !important;
+            padding: 120px 50px;
+        }
+
+        .gender-section .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .gender-content {
+            padding-right: 40px;
+        }
+
+        .gender-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .gender-label::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+        }
+
+        .gender-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .gender-description {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+        }
+
+        .gender-features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .gender-feature-box {
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 2px solid transparent;
+            padding: 24px;
+            border-radius: 12px;
+        }
+
+        .gender-feature-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gold);
+            color: #000;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+
+        .gender-feature-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .gender-feature-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+
+        .gender-feature-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-muted);
+        }
+
+        .gender-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--gold);
+            color: #000;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 11px 28px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            margin-top: 16px;
+        }
+
+        .gender-link:hover {
+            gap: 20px;
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+        }
+
+        .gender-images {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+            align-items: start;
+        }
+
+        .gender-image-main {
+             grid-column: 1 / 10;
+            aspect-ratio: 4 / 3;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .gender-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: filter 0.7s ease, transform 0.7s ease;
+        }
+
+        .gender-image-main:hover img {
+            transform: scale(1.02);
+        }
+
+        .gender-image-portrait {
+            grid-column: 7 / 13;
+            grid-row: 1;
+            aspect-ratio: 1 / 1;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border: 8px solid #1a1510;
+            position: relative;
+            margin-top: auto;
+            margin-bottom: -40px;
+            z-index: 2;
+        }
+
+        .gender-image-portrait img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Policy Advocacy Custom Section */
+        .policy-section {
+            background: linear-gradient(135deg, #000 0%, #1a1510 100%) !important;
+            padding: 120px 50px;
+        }
+
+        .policy-section .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .policy-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+
+        .policy-image-top {
+            grid-column: 1;
+            grid-row: 1;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .policy-image-top img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .policy-stat-box {
+            grid-column: 1;
+            grid-row: 2;
+            background: var(--gold);
+            color: #000;
+            padding: 32px 24px;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .policy-stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .policy-stat-label {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1.4;
+        }
+
+        .policy-image-bottom {
+            grid-column: 2;
+            grid-row: 1 / 3;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .policy-image-bottom img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .policy-content {
+            padding-left: 20px;
+        }
+
+        .policy-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .policy-label::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+        }
+
+        .policy-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .policy-description {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        .policy-features {
+            margin-bottom: 32px;
+        }
+
+        .policy-feature {
+            display: flex;
+            align-items: start;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .policy-check {
+            width: 24px;
+            height: 24px;
+            background: var(--gold);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .policy-feature-content {
+            flex: 1;
+        }
+
+        .policy-feature-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+
+        .policy-feature-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-muted);
+        }
+
+        .policy-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--gold);
+            color: #000;
+            padding: 11px 28px;
+            border: none;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .policy-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+        }
+
+        /* Political Justice Custom Section */
+        .political-section {
+            background: linear-gradient(180deg, #000 0%, #1a1510 100%) !important;
+            padding: 120px 50px;
+        }
+
+        .political-section .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: start;
+        }
+
+        .political-content {
+            padding-right: 40px;
+        }
+
+        .political-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 24px;
+        }
+
+        .political-label::before {
+            content: '';
+            width: 32px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--purple));
+        }
+
+        .political-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 900;
+            color: var(--white);
+            margin-bottom: 32px;
+            line-height: 1.2;
+        }
+
+        .political-title .highlight {
+            background: linear-gradient(135deg, var(--gold), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .political-description {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+        }
+
+        .political-features {
+            margin-bottom: 32px;
+        }
+
+        .political-feature {
+            display: flex;
+            align-items: start;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .political-check {
+            width: 24px;
+            height: 24px;
+            background: var(--gold);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .political-feature-content {
+            flex: 1;
+        }
+
+        .political-feature-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+
+        .political-feature-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-muted);
+        }
+
+        .political-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--gold);
+            color: #000;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 11px 28px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            margin-top: 16px;
+        }
+
+        .political-link:hover {
+            gap: 20px;
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+        }
+
+        .political-images {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+            align-items: start;
+        }
+
+        .political-image-main {
+            grid-column: 1 / 9;
+            aspect-ratio: 4 / 5;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .political-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: filter 0.7s ease, transform 0.7s ease;
+        }
+
+        .political-image-main:hover img {
+            transform: scale(1.02);
+        }
+
+        .political-image-portrait {
+            grid-column: 7 / 13;
+            grid-row: 1;
+            aspect-ratio: 1 / 1;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border: 8px solid #1a1510;
+            position: relative;
+            margin-top: auto;
+            margin-bottom: -40px;
+            z-index: 2;
+        }
+
+        .political-image-portrait img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Full-width Sections */
+        .full-section {
+            padding: 120px 50px;
+            background: linear-gradient(180deg, #000 0%, #1a1510 100%);
+        }
+
+        .full-section:nth-of-type(even) {
+            background: linear-gradient(180deg, #1a1510 0%, #000 100%);
+        }
+
+        .section-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .section-container.reverse {
+            direction: rtl;
+        }
+
+        .section-container.reverse > * {
+            direction: ltr;
+        }
+
+        .section-content {
+            padding: 50px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+        }
+
+        .section-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .section-description {
+            font-size: 17px;
+            line-height: 1.85;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+        }
+
+        .section-features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 32px;
+        }
+
+        .section-features li {
+            display: flex;
+            align-items: start;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .feature-icon {
+            width: 24px;
+            height: 24px;
+            background: var(--gold);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: 700;
+            font-size: 14px;
+            margin-top: 2px;
+        }
+
+        .feature-text {
+            flex: 1;
+        }
+
+        .feature-title {
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+
+        .feature-desc {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .section-images {
+            position: relative;
+        }
+
+        .section-stat-card {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--gold-light)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+            padding: 24px 32px;
+            z-index: 5;
+        }
+
+        .section-stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .section-stat-label {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.3;
+        }
+
+        .section-main-image {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+        }
+
+        .section-main-image img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .section-main-image:hover img {
+            transform: scale(1.02);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 120px 50px;
+            background: linear-gradient(135deg, #1a1510 0%, #000 100%);
+        }
+
+        .cta-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 80px 60px;
+            background: linear-gradient(#111 0%, #111 100%) padding-box,
+                        linear-gradient(135deg, var(--gold), var(--purple)) border-box;
+            border: 3px solid transparent;
+            border-radius: 32px 0 32px 0;
+            position: relative;
+        }
+
+        .cta-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .cta-text {
+            font-size: 20px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto 48px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: var(--gold);
+            color: #000;
+            padding: 18px 48px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 8px 30px rgba(212, 175, 55, 0.35);
+        }
+
+        .cta-button:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 40px rgba(212, 175, 55, 0.5);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            box-shadow: none;
+        }
+
+        .cta-button.secondary:hover {
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold-light);
+            color: var(--gold-light);
+        }
+
+        /* Footer */
+        .main-footer {
+            background: linear-gradient(135deg, #000 0%, #1a1510 50%, #000 100%);
+            padding: 80px 50px 30px;
+        }
+
+        .main-footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 50px;
+        }
+
+        .footer-brand {
+            max-width: 400px;
+        }
+
+        .footer-logo {
+            display: inline-block;
+            background: #fff;
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .footer-logo-image {
+            height: 50px;
+            width: auto;
+            display: block;
+        }
+
+        .footer-tagline {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .footer-column {
+            color: #fff;
+        }
+
+        .footer-column-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 25px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-link-item {
+            margin-bottom: 15px;
+        }
+
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-link:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #9b6fd8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            transform: translateX(5px);
+        }
+
+        .footer-bottom-bar {
+            padding-top: 30px;
+            border-top: 2px solid transparent;
+            border-image: linear-gradient(90deg, transparent 0%, #d4af37 30%, #9b6fd8 70%, transparent 100%) 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-copyright {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 14px;
+        }
+
+        .footer-legal-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-legal-link {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-legal-link:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #9b6fd8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .header {
+                flex-direction: column;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 48px;
+            }
+
+            .merged-grid {
+                grid-template-columns: 1fr;
+                gap: 80px;
+            }
+
+            .climate-pillar,
+            .economic-pillar {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .climate-content {
+                order: 2;
+            }
+
+            .climate-images {
+                order: 1;
+            }
+
+            .economic-content {
+                order: 2;
+            }
+
+            .economic-images {
+                order: 1;
+            }
+
+            .climate-image-small,
+            .economic-image-small {
+                margin-bottom: -30px;
+                margin-left: 0;
+                margin-right: -16px;
+            }
+
+            .section-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .section-container.reverse {
+                direction: ltr;
+            }
+
+            .gender-section .section-container {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .gender-features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gender-image-portrait,
+            .political-image-portrait {
+                margin-bottom: -30px;
+            }
+
+            .policy-section .section-container {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .policy-images {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+            }
+
+            .policy-image-top {
+                grid-column: 1;
+                grid-row: 1;
+            }
+
+            .policy-stat-box {
+                grid-column: 1;
+                grid-row: 2;
+            }
+
+            .policy-image-bottom {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+            .political-section .section-container {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+
+            .political-content {
+                padding-right: 0;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 36px;
+            }
+
+            .banner-title {
+                font-size: 36px;
+            }
+
+            .section-content {
+                padding: 30px;
+            }
+
+            .pillar-title {
+                font-size: 32px;
+            }
+
+            .pillar-description {
+                font-size: 16px;
+            }
+
+            .climate-image-main,
+            .economic-image-main {
+                aspect-ratio: 16 / 10;
+            }
+
+            .climate-image-small,
+            .economic-image-small {
+                aspect-ratio: 1 / 1;
+            }
+
+            .section-title,
+            .pillar-title {
+                font-size: 28px;
+            }
+
+            .gender-title {
+                font-size: 32px;
+            }
+
+            .gender-content {
+                padding-right: 0;
+            }
+
+            .gender-image-main,
+            .political-image-main {
+                aspect-ratio: 16 / 10;
+            }
+
+            .gender-image-portrait,
+            .political-image-portrait {
+                aspect-ratio: 1 / 1;
+            }
+
+            .policy-title {
+                font-size: 32px;
+            }
+
+            .policy-content {
+                padding-left: 0;
+            }
+
+            .policy-image-top img {
+                height: 200px;
+            }
+
+            .policy-image-bottom img {
+                height: 300px;
+            }
+
+            .political-title {
+                font-size: 32px;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom-bar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-legal-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="images/uluntu-logo.png" alt="Uluntu Africa" class="logo-image">
+        </div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="our-work.html" class="active">Our Work</a>
+            <a href="#sankofa">Sankofa</a>
+            <a href="about.html">About</a>
+            <a href="#donate" class="donate-btn">DONATE</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-eyebrow">Driving Change • Building Justice • Empowering Communities</p>
+            <h1 class="hero-title">Our Work</h1>
+            <p class="hero-subtitle">
+                We work across five interconnected pillars of justice to create systemic change and build
+                a more equitable, sustainable, and thriving Africa for all people.
+            </p>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro-section">
+        <div class="intro-container">
+            <p class="intro-label">The Uluntu Approach</p>
+            <h2 class="intro-title">A Holistic Vision for Justice</h2>
+            <p class="intro-text">
+                At Uluntu Africa, we believe that true justice is intersectional. Climate, economic, gender,
+                policy, and political justice are deeply interconnected. When we address one, we strengthen all.
+                Our work is grounded in Uluntu, the belief in shared humanity and collective responsibility, affirming that true liberation is only possible when the most marginalized are uplifted.
+            </p>
+        </div>
+    </section>
+
+    <!-- Merged Climate & Economic Section -->
+    <section class="merged-section">
+        <div class="merged-container">
+            <div class="merged-grid">
+                <!-- Climate Justice -->
+                <div class="climate-pillar">
+                    <div class="climate-content">
+                        <div class="pillar-badge"></div>
+                        <h2 class="pillar-title">Climate Justice & Sustainability</h2>
+                        <p class="pillar-description">
+                            Climate change affects women and gender-diverse individuals hardest, yet their voices are often ignored and climate adaptive resources do not include their needs. We work with communities to combat climate change through advocacy, education, and sustainable practices, ensuring equity and resilience for all.
+                        </p>
+                        <div class="pillar-features" style="margin-bottom: 24px;">
+                            <div class="pillar-feature" style="display: flex; align-items: start; gap: 12px; margin-bottom: 16px;">
+                                <span style="color: var(--gold); font-weight: 700;">&#10003;</span>
+                                <p class="pillar-description" style="margin-bottom: 0;"><strong style="color: var(--white);">Research & Documentation</strong> – Collect data on how climate change affects LGBTQI+ persons in Nigeria.</p>
+                            </div>
+                            <div class="pillar-feature" style="display: flex; align-items: start; gap: 12px; margin-bottom: 16px;">
+                                <span style="color: var(--gold); font-weight: 700;">&#10003;</span>
+                                <p class="pillar-description" style="margin-bottom: 0;"><strong style="color: var(--white);">Policy Engagement</strong> – Advocate for climate policies that explicitly recognize and protect SOGIESC rights.</p>
+                            </div>
+                            <div class="pillar-feature" style="display: flex; align-items: start; gap: 12px; margin-bottom: 16px;">
+                                <span style="color: var(--gold); font-weight: 700;">&#10003;</span>
+                                <p class="pillar-description" style="margin-bottom: 0;"><strong style="color: var(--white);">Community-Led Solutions</strong> – Support queer-inclusive sustainability initiatives.</p>
+                            </div>
+                            <div class="pillar-feature" style="display: flex; align-items: start; gap: 12px; margin-bottom: 16px;">
+                                <span style="color: var(--gold); font-weight: 700;">&#10003;</span>
+                                <p class="pillar-description" style="margin-bottom: 0;"><strong style="color: var(--white);">Collaboration</strong> – Build alliances between LGBTQI+ movements and environmental justice advocates.</p>
+                            </div>
+                        </div>
+                        <a href="#" class="pillar-link">Learn More About Climate Justice</a>
+                    </div>
+                    <div class="climate-images">
+                        <div class="climate-image-main">
+                            <img src="./images/Climate Justice.png" alt="Solar panels and sustainable farming" loading="lazy">
+                        </div>
+                        <div class="climate-image-small">
+                            <img src="./images/climate-justice.jpg" alt="African women farmers in field" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Economic Equity -->
+                <div class="economic-pillar">
+                    <div class="economic-images">
+                        <div class="economic-image-main">
+                            <img src="./images/ChatGPT Image Jan 29, 2026, 10_45_46 PM.png" alt="Local African market with produce" loading="lazy">
+                        </div>
+                        <div class="economic-image-small">
+                            <img src="./images/Image_fx (37).png" alt="Financial literacy workshop" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="economic-content">
+                        <div class="pillar-badge"></div>
+                        <h2 class="pillar-title">Economic Equity & Prosperity</h2>
+                        <p class="pillar-description">
+                            We believe in building wealth from within. Our economic programs economic literacy, entrepreneurship, and fair practices that benefit our communities directly.
+                        </p>
+                        <p class="pillar-description">
+                            We promote fair resource distribution and sustainable economic growth that benefits all members of society. We tackle disparities by advocating for jobs, fair trade practices, and financial support for sidelined communities.
+                        </p>
+                        <a href="#" class="pillar-link">Explore Economic Programs</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Breaker -->
+    <section class="banner-breaker">
+        <div class="banner-content">
+            <div class="banner-badge">Advancing Justice</div>
+            <h2 class="banner-title">Gender Justice & Policy Advocacy</h2>
+            <p class="banner-subtitle">
+                Advancing justice through leadership development, community safety, and systemic legislative
+                reform across the continent.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gender Justice Section -->
+    <section class="full-section gender-section">
+        <div class="section-container">
+            <div class="gender-content">
+                <p class="gender-label"></p>
+                <h2 class="gender-title">Gender Justice & Inclusion</h2>
+                <p class="gender-description">
+                    We champion gender equity and human rights by dismantling systemic barriers that disproportionately affect women, gender-diverse individuals, and marginalized groups through education, advocacy, and inclusive programs.
+                </p>
+                <div class="gender-features-grid">
+                    <div class="gender-feature-box">
+                        <div class="gender-feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4 class="gender-feature-title">Equality</h4>
+                        <p class="gender-feature-desc"> Championing a world where all persons have equal access to resources, opportunities, and decision-making power.</p>
+                    </div>
+                    <div class="gender-feature-box">
+                        <div class="gender-feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h4 class="gender-feature-title">Inclusion</h4>
+                        <p class="gender-feature-desc">We create spaces where everyone feels seen, heard, and valued.</p>
+                    </div>
+                </div>
+                <a href="#" class="gender-link">Explore Gender Initiatives</a>
+            </div>
+            <div class="gender-images">
+                <div class="gender-image-main">
+                    <img src="./images/35cc1904-fe96-4c90-9076-5c9e15db22de.png" alt="Women in leadership workshop" loading="lazy">
+                </div>
+                <div class="gender-image-portrait">
+                    <img src="./images/Image_fx (57).png" alt="Woman leader portrait" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policy Advocacy Section -->
+    <section class="full-section policy-section">
+        <div class="section-container">
+            <div class="policy-images">
+                <div class="policy-image-top">
+                    <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=400&h=300&fit=crop" alt="Community rally" loading="lazy">
+                </div>
+                <div class="policy-stat-box">
+                    <div class="policy-stat-number" style="font-size: 28px; line-height: 1.3;">Power to<br>the People</div>
+                    <div class="policy-stat-label">JUSTICE THROUGH<br>POLICY</div>
+                </div>
+                <div class="policy-image-bottom">
+                    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500&h=400&fit=crop" alt="Legislative chamber" loading="lazy">
+                </div>
+            </div>
+            <div class="policy-content">
+                <p class="policy-label"></p>
+                <h2 class="policy-title">Policy & Legislative Advocacy</h2>
+                <p class="policy-description">
+                    We bridge the gap between community movements and high-level policy halls. Our work ensures that legislative frameworks reflect the lived realities of the people, translating grassroots energy into lasting systemic change because Power belongs in the hands of the people, not just the privileged. We work to influence laws and policies, ensuring they reflect the needs of marginalized voices—women, youth, and underserved communities who are too often silenced.
+                </p>
+                <div class="policy-features">
+                    <div class="policy-feature">
+                        <div class="policy-check">✓</div>
+                        <div class="policy-feature-content">
+                            <h4 class="policy-feature-title">Grassroots Lobbying</h4>
+                            <p class="policy-feature-desc">Training community members to engage directly with policy makers.</p>
+                        </div>
+                    </div>
+                    <div class="policy-feature">
+                        <div class="policy-check">✓</div>
+                        <div class="policy-feature-content">
+                            <h4 class="policy-feature-title">Legislative Oversight</h4>
+                            <p class="policy-feature-desc">Monitoring the implementation of gender-just laws across the region.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="policy-button">Download Policy Report</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Political Justice Section -->
+    <section class="full-section political-section">
+        <div class="section-container">
+            <div class="political-content">
+                <p class="political-label"></p>
+                <h2 class="political-title">Political Justice & <span class="highlight">Civic Engagement</span></h2>
+                <p class="political-description">
+                    Political justice is not an abstract ideal; it is the right of every person to have a voice
+                    in shaping their society. We empower marginalized communities to reclaim their voice in
+                    governance through active participation and policy reforms.
+                </p>
+                <div class="political-features">
+                    <div class="political-feature">
+                        <div class="political-check">✓</div>
+                        <div class="political-feature-content">
+                            <h4 class="political-feature-title">Policy Reform Advocacy</h4>
+                            <p class="political-feature-desc">Direct engagement with legislative bodies to drive change</p>
+                        </div>
+                    </div>
+                    <div class="political-feature">
+                        <div class="political-check">✓</div>
+                        <div class="political-feature-content">
+                            <h4 class="political-feature-title">Voter Education</h4>
+                            <p class="political-feature-desc">Empowering citizens with knowledge for informed choices</p>
+                        </div>
+                    </div>
+                    <div class="political-feature">
+                        <div class="political-check">✓</div>
+                        <div class="political-feature-content">
+                            <h4 class="political-feature-title">Grassroots Leadership</h4>
+                            <p class="political-feature-desc">Training community leaders to spearhead political discourse</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="political-link">Explore Initiatives</a>
+            </div>
+            <div class="political-images">
+                <div class="political-image-main">
+                    <img src="./images/ChatGPT Image Jan 29, 2026, 10_56_54 PM.png" alt="Political Justice - Civic engagement" loading="lazy">
+                </div>
+                <div class="political-image-portrait">
+                    <img src="./images/Image_fx (53).png" alt="Civic leader portrait" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2 class="cta-title">Join Us in Building Justice</h2>
+            <p class="cta-text">
+                Our work is only possible through the support of people like you who believe in a more just
+                and equitable world. Whether through partnership, volunteering, or financial support,
+                your contribution makes a lasting impact.
+            </p>
+            <div class="cta-buttons">
+                <a href="#" class="cta-button">Support Our Work</a>
+                <a href="#" class="cta-button secondary">Partner With Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="main-footer-container">
+            <div class="footer-content">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="images/uluntu-logo.png" alt="Uluntu Africa" class="footer-logo-image">
+                    </div>
+                    <p class="footer-tagline">Building a more equitable and sustainable world for all</p>
+                </div>
+
+                <!-- Navigate Column -->
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Navigate</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="index.html" class="footer-link">Home</a></li>
+                        <li class="footer-link-item"><a href="our-work.html" class="footer-link">Our Work</a></li>
+                        <li class="footer-link-item"><a href="#sankofa" class="footer-link">Sankofa</a></li>
+                        <li class="footer-link-item"><a href="about.html" class="footer-link">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Column -->
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="#blog" class="footer-link">Blog</a></li>
+                        <li class="footer-link-item"><a href="#publications" class="footer-link">Publications</a></li>
+                        <li class="footer-link-item"><a href="#reports" class="footer-link">Reports</a></li>
+                        <li class="footer-link-item"><a href="#media" class="footer-link">Media</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get Involved Column -->
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Get Involved</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link-item"><a href="#volunteer" class="footer-link">Volunteer</a></li>
+                        <li class="footer-link-item"><a href="#donate" class="footer-link">Donate</a></li>
+                        <li class="footer-link-item"><a href="#partner" class="footer-link">Partner</a></li>
+                        <li class="footer-link-item"><a href="#events" class="footer-link">Events</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom-bar">
+                <p class="footer-copyright">© 2025 Uluntu Africa (F.A.C.E). All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#privacy" class="footer-legal-link">Privacy Policy</a>
+                    <a href="#terms" class="footer-legal-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
